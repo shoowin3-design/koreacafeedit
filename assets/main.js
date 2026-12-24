@@ -38,6 +38,20 @@
       date: '2026-12-24T15:00:00+09:00',
       displayDate: '24 December 2026',
       readTime: '14 min read'
+    },
+    {
+      slug: 'korean-traditional-tea-guide.html',
+      category: 'tea',
+      categoryLabel: 'Tea & Tradition',
+      kicker: 'The slow cup',
+      title: 'Korean Traditional Tea Guide: Omija, Yuja, Ssanghwa, Nokcha & Hanok Teahouses',
+      shortTitle: 'Korean traditional tea guide',
+      excerpt: 'What each Korean traditional tea is and how it tastes — omija-cha, yuja-cha, ssanghwa-cha, daechu-cha, saenggang-cha, nokcha and the everyday grain teas — plus caffeine, hanok teahouses, pairings and how to order.',
+      image: 'images/tea-yuja-bowl.webp',
+      imageAlt: 'A white ceramic bowl of golden yuja tea, Korean citron tea, on a dark wooden tray',
+      date: '2026-12-24T20:30:00+09:00',
+      displayDate: '24 December 2026',
+      readTime: '15 min read'
     }
   ];
 
