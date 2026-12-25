@@ -52,6 +52,20 @@
       date: '2026-12-24T20:30:00+09:00',
       displayDate: '24 December 2026',
       readTime: '15 min read'
+    },
+    {
+      slug: 'korean-coffee-guide.html',
+      category: 'coffee',
+      categoryLabel: 'Coffee',
+      kicker: 'The daily cup',
+      title: 'Korean Coffee Guide: Iced Americano, Specialty Roasters, Einspänner & Seoul’s Coffee Culture',
+      shortTitle: 'Korean coffee guide',
+      excerpt: 'Why iced americano is drunk all year, how grab-and-go chains, mainstream chains and specialty roasters compare, the signature drinks to try — Einspänner, cream latte, black sesame, mugwort, dalgona and sweet corn — plus five coffee neighbourhoods and how to order like a local.',
+      image: 'images/coffee-iced-americano.webp',
+      imageAlt: 'An iced americano with layered espresso in a glass, beside a small espresso sidecar, on a metal café tray',
+      date: '2026-12-25T20:30:00+09:00',
+      displayDate: '25 December 2026',
+      readTime: '16 min read'
     }
   ];
 

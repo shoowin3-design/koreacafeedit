@@ -22,3 +22,24 @@ All ten photographs were downloaded from Wikimedia Commons at 1600 px wide and c
 | `tea-ricecakes.webp` | [File:Tea and rice cakes in a Korean tea house.jpg](https://commons.wikimedia.org/wiki/File%3ATea_and_rice_cakes_in_a_Korean_tea_house.jpg) | Danica | CC BY 2.0 |
 
 Note: the file `tea-yuja-glass.webp` and the other CC BY-SA files are resized adaptations shared under the same licence as the original.
+
+## Article 4 — Korean coffee guide (`coffee-*.webp`)
+
+Ten photographs are from Pexels (Pexels License, resized only) and two from Wikimedia Commons (CC BY-SA, resized only). Full source pages and licence links are in [../ASSET_CREDITS.md](../ASSET_CREDITS.md), rows 39–50.
+
+| File | Source page | Author | Licence |
+| --- | --- | --- | --- |
+| `coffee-iced-americano.webp` | [Pexels 34932738](https://www.pexels.com/photo/iced-americano-with-layered-espresso-in-glass-34932738/) | Nguyễn Tiến Thịnh | Pexels License |
+| `coffee-iced-americano-top.webp` | [Pexels 16550824](https://www.pexels.com/photo/coffee-with-ice-16550824/) | Amar Preciado | Pexels License |
+| `coffee-takeaway-cups.webp` | [Pexels 14818898](https://www.pexels.com/photo/disposable-cup-of-coffee-on-wooden-table-top-14818898/) | Olena Bohovyk | Pexels License |
+| `coffee-roastery-beans.webp` | [Pexels 22718754](https://www.pexels.com/photo/coffee-beans-in-a-metal-roasting-machine-22718754/) | Diego Romero | Pexels License |
+| `coffee-roastery-pourover.webp` | [Pexels 4927138](https://www.pexels.com/photo/a-person-pouring-coffee-4927138/) | Anna Tarazevich | Pexels License |
+| `coffee-dalgona.webp` | [Pexels 8548113](https://www.pexels.com/photo/a-cup-of-dalgona-coffee-8548113/) | Martin Munkacsi | Pexels License |
+| `coffee-cream-latte.webp` | [Pexels 17506108](https://www.pexels.com/photo/drink-with-white-cream-in-glass-in-cafe-17506108/) | Franco Monsalvo | Pexels License |
+| `coffee-seoul-street.webp` | [Pexels 31872707](https://www.pexels.com/photo/cozy-hand-drip-coffee-shop-in-seoul-s-streets-31872707/) | Theodore Nguyen | Pexels License |
+| `coffee-order-kiosk.webp` | [Pexels 12935048](https://www.pexels.com/photo/a-close-up-shot-of-a-cashier-using-a-point-of-sale-system-12935048/) | iMin Technology | Pexels License |
+| `coffee-cafe-interior.webp` | [Pexels 31368760](https://www.pexels.com/photo/cozy-industrial-style-cafe-interior-with-wooden-decor-31368760/) | Little forest (작은 숲) | Pexels License |
+| `coffee-einspanner.webp` | [File:Einspänner mit Schlag und Dekorhippe.jpg](https://commons.wikimedia.org/wiki/File%3AEinsp%C3%A4nner_mit_Schlag_und_Dekorhippe.jpg) | johl | CC BY-SA 2.0 |
+| `coffee-gangneung-street.webp` | [File:Gangneung coffee street entrance.jpg](https://commons.wikimedia.org/wiki/File%3AGangneung_coffee_street_entrance.jpg) | Altostratus | CC BY-SA 4.0 |
+
+Note: the two CC BY-SA files (`coffee-einspanner.webp`, `coffee-gangneung-street.webp`) are resized adaptations shared under the same licence as the originals.
