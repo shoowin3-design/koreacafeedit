@@ -43,3 +43,26 @@ Ten photographs are from Pexels (Pexels License, resized only) and two from Wiki
 | `coffee-gangneung-street.webp` | [File:Gangneung coffee street entrance.jpg](https://commons.wikimedia.org/wiki/File%3AGangneung_coffee_street_entrance.jpg) | Altostratus | CC BY-SA 4.0 |
 
 Note: the two CC BY-SA files (`coffee-einspanner.webp`, `coffee-gangneung-street.webp`) are resized adaptations shared under the same licence as the originals.
+
+## Article 5 — Korean café neighbourhoods & architecture guide (`arch-*.webp`)
+
+All fourteen photographs are from Pexels (Pexels License, resized to a 1600 px long edge / 1200 px for portrait and converted to WebP only). Full source pages and licence links are in [../ASSET_CREDITS.md](../ASSET_CREDITS.md), rows 51–64.
+
+| File | Source page (Pexels) | Author | Licence |
+| --- | --- | --- | --- |
+| `arch-hanok-lawn.webp` | [Pexels 13774523](https://www.pexels.com/photo/recreation-area-in-park-13774523/) | 준섭 윤 | Pexels License |
+| `arch-hanok-cafe-exterior.webp` | [Pexels 4847619](https://www.pexels.com/photo/building-of-cafe-in-south-korea-4847619/) | Markus Winkler | Pexels License |
+| `arch-hanok-courtyard.webp` | [Pexels 41451419](https://www.pexels.com/photo/traditional-hanok-courtyard-in-autumn-41451419/) | MH Jeong | Pexels License |
+| `arch-hanok-doors.webp` | [Pexels 33148957](https://www.pexels.com/photo/traditional-korean-architecture-in-bukchon-hanok-village-33148957/) | Angelina Rodionow | Pexels License |
+| `arch-warehouse-shell.webp` | [Pexels 34440925](https://www.pexels.com/photo/industrial-warehouse-interior-with-exposed-brick-and-steel-34440925/) | Glypse Tan | Pexels License |
+| `arch-brick-bar.webp` | [Pexels 39478022](https://www.pexels.com/photo/39478022/) | Hasini Parsa | Pexels License |
+| `arch-brick-arch.webp` | [Pexels 30338437](https://www.pexels.com/photo/cozy-brick-walled-cafe-interior-with-chairs-30338437/) | Vinh Chế | Pexels License |
+| `arch-minimal-glass.webp` | [Pexels 34493635](https://www.pexels.com/photo/modern-minimalist-cafe-interior-design-34493635/) | Madzery Ma | Pexels License |
+| `arch-window-bar.webp` | [Pexels 5461666](https://www.pexels.com/photo/chairs-and-tables-on-the-windows-of-a-coffee-shop-5461666/) | Amelia Hallsworth | Pexels License |
+| `arch-gallery-lounge.webp` | [Pexels 34307739](https://www.pexels.com/photo/modern-art-gallery-interior-with-cozy-seating-34307739/) | Sharath G. | Pexels License |
+| `arch-rooftop-terrace.webp` | [Pexels 33415133](https://www.pexels.com/photo/modern-rooftop-terrace-in-south-korea-33415133/) | Gül Işık | Pexels License |
+| `arch-seoul-alley-cafe.webp` | [Pexels 38221185](https://www.pexels.com/photo/charming-street-cafe-with-outdoor-seating-38221185/) | bynamnamnam | Pexels License |
+| `arch-terrace-greenery.webp` | [Pexels 31624025](https://www.pexels.com/photo/charming-outdoor-cafe-with-greenery-and-tables-31624025/) | Elif Sevim | Pexels License |
+| `arch-sunlit-windows.webp` | [Pexels 29274452](https://www.pexels.com/photo/cozy-urban-cafe-with-natural-sunlight-from-large-windows-29274452/) | Willian Justen de Vasconcelos | Pexels License |
+
+Note: these photographs illustrate café space types (hanok, warehouse, minimal, gallery, rooftop, terrace, window bar) rather than named venues in the article.

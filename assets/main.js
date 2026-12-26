@@ -66,6 +66,20 @@
       date: '2026-12-25T20:30:00+09:00',
       displayDate: '25 December 2026',
       readTime: '16 min read'
+    },
+    {
+      slug: 'korean-cafe-neighborhoods-architecture-guide.html',
+      category: 'culture',
+      categoryLabel: 'Café Culture',
+      kicker: 'Space & neighbourhoods',
+      title: 'Korean Café Neighborhoods & Architecture Guide: Hanok Courtyards, Seongsu Factories, Rooftops & Waiting Culture',
+      shortTitle: 'Korean café neighbourhoods & architecture',
+      excerpt: 'How to read the rooms that define Korean café culture — hanok courtyards in Ikseon-dong, Bukchon and Seochon, converted factories in Seongsu and Mullae, minimal, gallery and rooftop cafés in Hannam and Yeonnam — plus waiting lists, time limits, seasonal terraces and photo etiquette.',
+      image: 'images/arch-hanok-lawn.webp',
+      imageAlt: 'A traditional Korean hanok building with a tiled roof and a courtyard of bean-bag seats and low tables in Seoul',
+      date: '2026-12-26T20:30:00+09:00',
+      displayDate: '26 December 2026',
+      readTime: '18 min read'
     }
   ];
 
