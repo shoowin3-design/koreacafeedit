@@ -80,6 +80,20 @@
       date: '2026-12-26T20:30:00+09:00',
       displayDate: '26 December 2026',
       readTime: '18 min read'
+    },
+    {
+      slug: 'korean-tteok-hangwa-rice-cakes-guide.html',
+      category: 'desserts',
+      categoryLabel: 'Desserts & Bakery',
+      kicker: 'Rice cakes & hangwa',
+      title: 'Korean Tteok & Hangwa Guide: Rice Cakes, Traditional Sweets, Modern Café Twists & Gift Boxes',
+      shortTitle: 'Korean tteok & hangwa guide',
+      excerpt: 'The four families of Korean rice cake — steamed sirutteok, pounded injeolmi, shaped songpyeon and pan-fried hwajeon — plus hangwa sweets (yugwa, yakgwa, gangjeong, dasik, jeonggwa), how Seoul cafés remade them, and how to buy, store, gift and travel home with them.',
+      image: 'images/tteok-hangwa-box.webp',
+      imageAlt: 'A wooden gift box of assorted Korean hangwa — puffed yugwa, gangjeong, pressed dasik and honey-glazed jeonggwa — on pink cloth',
+      date: '2026-12-27T20:30:00+09:00',
+      displayDate: '27 December 2026',
+      readTime: '20 min read'
     }
   ];
 

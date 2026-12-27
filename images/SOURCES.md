@@ -66,3 +66,29 @@ All fourteen photographs are from Pexels (Pexels License, resized to a 1600 px l
 | `arch-sunlit-windows.webp` | [Pexels 29274452](https://www.pexels.com/photo/cozy-urban-cafe-with-natural-sunlight-from-large-windows-29274452/) | Willian Justen de Vasconcelos | Pexels License |
 
 Note: these photographs illustrate café space types (hanok, warehouse, minimal, gallery, rooftop, terrace, window bar) rather than named venues in the article.
+
+## Article 6 — Korean tteok & hangwa guide (`tteok-*.webp`, `hangwa-*.webp`, `cafe-modern-dessert.webp`)
+
+Seventeen new photographs: thirteen from Wikimedia Commons (public domain, CC0, CC BY and CC BY-SA licences, resized only) and four from Pexels (Pexels License, resized only). Full source pages and licence links are in [../ASSET_CREDITS.md](../ASSET_CREDITS.md), rows 65–81.
+
+| File | Source page | Author | Licence |
+| --- | --- | --- | --- |
+| `tteok-hangwa-box.webp` | [File:Korean hangwa.jpg](https://commons.wikimedia.org/wiki/File:Korean_hangwa.jpg) | stegano | Public domain |
+| `tteok-sirutteok.webp` | [File:Sirutteok.jpg](https://commons.wikimedia.org/wiki/File:Sirutteok.jpg) | Hyeon-Jeong Suk | CC BY 2.0 |
+| `tteok-injeolmi.webp` | [File:Injeolmi.jpg](https://commons.wikimedia.org/wiki/File:Injeolmi.jpg) | ally j | CC0 |
+| `tteok-garaetteok.webp` | [File:Garae-tteok.jpg](https://commons.wikimedia.org/wiki/File:Garae-tteok.jpg) | Sulkkun | CC BY-SA 4.0 |
+| `tteok-gyeongdan.webp` | [File:Gyeongdan.jpg](https://commons.wikimedia.org/wiki/File:Gyeongdan.jpg) | Hyeon-Jeong Suk | CC BY 2.0 |
+| `tteok-hwajeon.webp` | [File:Daechu-ssuk-hwajeon.jpg](https://commons.wikimedia.org/wiki/File:Daechu-ssuk-hwajeon.jpg) | wizdata | CC0 |
+| `tteok-making.webp` | [Pexels 31851342](https://www.pexels.com/photo/traditional-korean-rice-cake-preparation-outdoors-31851342/) | FREE VIDEO HAPPY | Pexels License |
+| `tteok-black-sesame.webp` | [File:Black sesame injeolmi.jpg](https://commons.wikimedia.org/wiki/File:Black_sesame_injeolmi.jpg) | Hyeon-Jeong Suk | CC BY 2.0 |
+| `hangwa-yugwa-tea.webp` | [File:Korean tea and yugwa-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_tea_and_yugwa-01.jpg) | Amsikle | CC BY-SA 2.0 |
+| `hangwa-gangjeong.webp` | [File:Gangjeong.jpg](https://commons.wikimedia.org/wiki/File:Gangjeong.jpg) | 최광모 | CC BY-SA 4.0 |
+| `hangwa-dasik.webp` | [File:연다식 (1).JPG](https://commons.wikimedia.org/wiki/File:%EC%97%B0%EB%8B%A4%EC%8B%9D_(1).JPG) | Jocelyndurrey | CC BY-SA 4.0 |
+| `hangwa-jeonggwa.webp` | [File:련근 정과 (1).JPG](https://commons.wikimedia.org/wiki/File:%EB%A0%A8%EA%B7%BC_%EC%A0%95%EA%B3%BC_(1).JPG) | Jocelyndurrey | CC BY-SA 4.0 |
+| `hangwa-yakgwa.webp` | [File:Yakgwa.jpg](https://commons.wikimedia.org/wiki/File:Yakgwa.jpg) | Lawren00 | CC BY-SA 3.0 |
+| `hangwa-shop-window.webp` | [File:Boutique de sucreries, Séoul, Corée du Sud.jpg](https://commons.wikimedia.org/wiki/File:Boutique_de_sucreries,_S%C3%A9oul,_Cor%C3%A9e_du_Sud.jpg) | softrime2006 | CC BY-SA 2.5 |
+| `tteok-modern-box.webp` | [Pexels 35470284](https://www.pexels.com/photo/elegant-assorted-asian-desserts-in-wooden-box-35470284/) | Teresa Wang | Pexels License |
+| `tteok-modern-cakes.webp` | [Pexels 23355697](https://www.pexels.com/photo/cute-korean-mooncakes-on-wooden-board-23355697/) | Brian Phetmeuangmay | Pexels License |
+| `cafe-modern-dessert.webp` | [Pexels 38975923](https://www.pexels.com/photo/cozy-cafe-scene-with-dessert-and-coffee-by-window-38975923/) | Amine Kübranur Çakıroğlu | Pexels License |
+
+Note: the CC BY-SA files are resized adaptations shared under the same licence as the originals. `hangwa-shop-window.webp` is stored at its native 1024 × 768. The modern rice-cake, café and market photos illustrate styles rather than named venues.
