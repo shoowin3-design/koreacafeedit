@@ -92,3 +92,24 @@ Seventeen new photographs: thirteen from Wikimedia Commons (public domain, CC0, 
 | `cafe-modern-dessert.webp` | [Pexels 38975923](https://www.pexels.com/photo/cozy-cafe-scene-with-dessert-and-coffee-by-window-38975923/) | Amine Kübranur Çakıroğlu | Pexels License |
 
 Note: the CC BY-SA files are resized adaptations shared under the same licence as the originals. `hangwa-shop-window.webp` is stored at its native 1024 × 768. The modern rice-cake, café and market photos illustrate styles rather than named venues.
+
+## Article 7 — Korean green tea & matcha guide (`matcha-*.webp`)
+
+Twelve new photographs: seven from Wikimedia Commons (CC0, CC BY and CC BY-SA licences, resized only except where noted) and five from Pexels (Pexels License, resized only). Full source pages and licence links are in [../ASSET_CREDITS.md](../ASSET_CREDITS.md), rows 82–93.
+
+| File | Source page | Author | Licence |
+| --- | --- | --- | --- |
+| `matcha-boseong-field.webp` | [Pexels 31860105](https://www.pexels.com/photo/lush-green-tea-fields-in-boseong-south-korea-31860105/) | FREE VIDEO HAPPY | Pexels License |
+| `matcha-boseong-leaves.webp` | [File:Boseong Green Tea Field in summer 2017.jpg](https://commons.wikimedia.org/wiki/File:Boseong_Green_Tea_Field_in_summer_2017.jpg) | S Shamima Nasrin | CC BY-SA 4.0 |
+| `matcha-jeju-osulloc-field.webp` | [File:O'Sulloc Tea Fields, Jeju - Osulloc2565.jpg](https://commons.wikimedia.org/wiki/File:O%27Sulloc_Tea_Fields,_Jeju_-_Osulloc2565.jpg) | lumoplank | CC0 |
+| `matcha-hadong-sejak.webp` | [File:Jirisan sejak.jpg](https://commons.wikimedia.org/wiki/File:Jirisan_sejak.jpg) | youngki son | CC0 |
+| `matcha-korea-tea-field-autumn.webp` | [Pexels 4183352](https://www.pexels.com/photo/tea-plantation-in-a-countryside-4183352/) | Taryn Elliott | Pexels License |
+| `matcha-nokcha-bowl.webp` | [File:Nokcha.jpg](https://commons.wikimedia.org/wiki/File:Nokcha.jpg) | Michael Allen Smith | CC BY-SA 2.0 |
+| `matcha-powder-layout.webp` | [File:Matcha layout with leaf, tea, and powder.jpg](https://commons.wikimedia.org/wiki/File:Matcha_layout_with_leaf,_tea,_and_powder.jpg) | dungthuyvunguyen | CC0 |
+| `matcha-whisk-bowl.webp` | [Pexels 39863692](https://www.pexels.com/photo/traditional-matcha-tea-preparation-in-ceramic-bowl-39863692/) | jesus cortes | Pexels License |
+| `matcha-latte-cafe.webp` | [Pexels 33730828](https://www.pexels.com/photo/matcha-latte-and-cake-on-wooden-table-33730828/) | Anya Dunes | Pexels License |
+| `matcha-dessert-tray.webp` | [Pexels 29186454](https://www.pexels.com/photo/matcha-dessert-and-cake-on-wooden-tray-29186454/) | Anh Nguyen | Pexels License |
+| `matcha-boseong-dessert-set.webp` | [File:Boseong green tea and green tea desserts.jpg](https://commons.wikimedia.org/wiki/File:Boseong_green_tea_and_green_tea_desserts.jpg) | 강응규 | CC BY 2.0 |
+| `matcha-dado-table.webp` | [File:Korean tea ceremony, 2012.jpg](https://commons.wikimedia.org/wiki/File:Korean_tea_ceremony,_2012.jpg) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 |
+
+Note: the CC BY-SA files are resized adaptations shared under the same licence as the originals. `matcha-hadong-sejak.webp` was also cropped at the top (top 20% removed) to exclude faces; `matcha-powder-layout.webp` is stored at its native 1280 × 854. The matcha bowl, latte and dessert photos illustrate styles rather than a named Korean venue.

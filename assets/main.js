@@ -94,6 +94,20 @@
       date: '2026-12-27T20:30:00+09:00',
       displayDate: '27 December 2026',
       readTime: '20 min read'
+    },
+    {
+      slug: 'korean-matcha-green-tea-jeju-boseong-guide.html',
+      category: 'tea',
+      categoryLabel: 'Tea & Tradition',
+      kicker: 'Leaf to bowl',
+      title: 'Korean Green Tea & Matcha Guide: Jeju vs. Boseong, Harvest Grades, Dado Etiquette & Modern Tea Bars',
+      shortTitle: 'Korean green tea & matcha guide',
+      excerpt: 'How Jeju, Boseong and Hadong compare, what ujeon, sejak, jungjak and daejak mean, how Korean dado and darye etiquette works, how to brew leaf tea and whisk matcha, and where modern tea bars and matcha dessert cafés fit in.',
+      image: 'images/matcha-boseong-field.webp',
+      imageAlt: 'Terraced rows of green tea bushes curving over a hillside in Boseong, South Korea',
+      date: '2026-12-28T20:30:00+09:00',
+      displayDate: '28 December 2026',
+      readTime: '20 min read'
     }
   ];
 
