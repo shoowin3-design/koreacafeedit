@@ -113,3 +113,22 @@ Twelve new photographs: seven from Wikimedia Commons (CC0, CC BY and CC BY-SA li
 | `matcha-dado-table.webp` | [File:Korean tea ceremony, 2012.jpg](https://commons.wikimedia.org/wiki/File:Korean_tea_ceremony,_2012.jpg) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 |
 
 Note: the CC BY-SA files are resized adaptations shared under the same licence as the originals. `matcha-hadong-sejak.webp` was also cropped at the top (top 20% removed) to exclude faces; `matcha-powder-layout.webp` is stored at its native 1280 × 854. The matcha bowl, latte and dessert photos illustrate styles rather than a named Korean venue.
+
+## Article 8 — Korean instant coffee, dalgona & pouch coffee guide (`instant-*.webp`)
+
+Ten new photographs: five from Wikimedia Commons (CC0, public domain, CC BY and CC BY-SA licences, resized only except where noted) and five from Pexels (Pexels License, resized only). Full source pages and licence links are in [../ASSET_CREDITS.md](../ASSET_CREDITS.md), rows 94–103.
+
+| File | Source page | Author | Licence |
+| --- | --- | --- | --- |
+| `instant-dalgona-coffee.webp` | [Pexels 8548113](https://www.pexels.com/photo/a-cup-of-dalgona-coffee-8548113/) | Martin Munkacsi | Pexels License |
+| `instant-vending.webp` | [File:Vending machines at Haeundae.jpg](https://commons.wikimedia.org/wiki/File:Vending_machines_at_Haeundae.jpg) | Yuyudevil | Public domain |
+| `instant-maxim-sticks.webp` | [File:Korean coffee mix Maxim.jpg](https://commons.wikimedia.org/wiki/File:Korean_coffee_mix_Maxim.jpg) | Startandstar | CC0 |
+| `instant-granules.webp` | [Pexels 6781594](https://www.pexels.com/photo/jar-of-coffee-on-table-6781594/) | itschansy | Pexels License |
+| `instant-dalgona-candy.webp` | [File:Squid Game dalgona cookies, Santiago de Compostela, Spain, Triplecaña, 2021-10-21.jpg](https://commons.wikimedia.org/wiki/File:Squid_Game_dalgona_cookies,_Santiago_de_Compostela,_Spain,_Tripleca%C3%B1a,_2021-10-21.jpg) | Triplecaña | CC BY-SA 4.0 |
+| `instant-ice-cups.webp` | [File:2020-03-31 20.03.11 CU 원주단구2차점 얼음.jpg](https://commons.wikimedia.org/wiki/File:2020-03-31_20.03.11_CU_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC2%EC%B0%A8%EC%A0%90_%EC%96%BC%EC%9D%8C.jpg) | Choi Kwang-mo | CC0 |
+| `instant-canned-coffee.webp` | [File:Korean canned coffee-Let's be.jpg](https://commons.wikimedia.org/wiki/File:Korean_canned_coffee-Let%27s_be.jpg) | egg (Hong, Yun Seon) | CC BY 2.0 |
+| `instant-iced-cup.webp` | [Pexels 17149854](https://www.pexels.com/photo/iced-coffee-in-disposable-cup-17149854/) | Darya Grey_Owl | Pexels License |
+| `instant-cold-brew.webp` | [Pexels 29130127](https://www.pexels.com/photo/cold-brew-coffee-bottle-surrounded-by-glasses-29130127/) | Shahin Mren | Pexels License |
+| `instant-drip-bag.webp` | [Pexels 8004543](https://www.pexels.com/photo/8004543/) | Darina Belonogova | Pexels License |
+
+Note: the CC BY-SA file (`instant-dalgona-candy.webp`) is a resized adaptation shared under the same licence as the original and is stored at its native 1481 × 1481; `instant-maxim-sticks.webp` is stored at 1600 × 1600. The Pexels and remaining Commons photos illustrate styles rather than named Korean venues, except `instant-ice-cups.webp` (a CU store freezer) and `instant-dalgona-candy.webp` (a café box in Spain).

@@ -108,6 +108,20 @@
       date: '2026-12-28T20:30:00+09:00',
       displayDate: '28 December 2026',
       readTime: '20 min read'
+    },
+    {
+      slug: 'korean-instant-coffee-dalgona-rtd-guide.html',
+      category: 'coffee',
+      categoryLabel: 'Coffee',
+      kicker: 'Mix sticks & ice cups',
+      title: 'Korean Instant Coffee, Dalgona & Convenience Store Pouches: How Mix Sticks, RTD Cups & Home Café Culture Work',
+      shortTitle: 'Korean instant coffee, dalgona & pouch coffee guide',
+      excerpt: 'What is actually inside a Korean coffee-mix stick, how dabang coffee and vending machines work, how to make dalgona coffee, how convenience-store pouch coffee and ice cups work, and how RTD cans, cold-brew concentrate, drip bags, caffeine and sugar fit in.',
+      image: 'images/instant-dalgona-coffee.webp',
+      imageAlt: 'A top-down view of a glass of dalgona coffee covered in a glossy caramel-coloured whipped coffee foam on a wicker table',
+      date: '2026-12-29T20:30:00+09:00',
+      displayDate: '29 December 2026',
+      readTime: '20 min read'
     }
   ];
 
