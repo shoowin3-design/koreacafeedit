@@ -132,3 +132,26 @@ Ten new photographs: five from Wikimedia Commons (CC0, public domain, CC BY and 
 | `instant-drip-bag.webp` | [Pexels 8004543](https://www.pexels.com/photo/8004543/) | Darina Belonogova | Pexels License |
 
 Note: the CC BY-SA file (`instant-dalgona-candy.webp`) is a resized adaptation shared under the same licence as the original and is stored at its native 1481 × 1481; `instant-maxim-sticks.webp` is stored at 1600 × 1600. The Pexels and remaining Commons photos illustrate styles rather than named Korean venues, except `instant-ice-cups.webp` (a CU store freezer) and `instant-dalgona-candy.webp` (a café box in Spain).
+
+## Article 9 — Korean study cafés, book cafés & late-night work spots (`study-*`, `bookcafe-*`, `comic-*`, `lpcafe-*`, `late-*`)
+
+Fourteen new photographs: ten from Pexels (Pexels License, resized only) and four from Wikimedia Commons (CC0 and CC BY-SA 4.0; resized only). Full source pages and licence links are in [../ASSET_CREDITS.md](../ASSET_CREDITS.md), rows 104–117.
+
+| File | Source page | Author | Licence |
+| --- | --- | --- | --- |
+| `study-carrel-lamps.webp` | [Pexels 37732193](https://www.pexels.com/photo/library-computer-workstations-in-quiet-study-area-37732193/) | SHOX ART | Pexels License |
+| `study-acc-reading-room.webp` | [Pexels 14612127](https://www.pexels.com/photo/the-special-reading-room-at-the-asia-culture-center-in-gwangju-south-korea-14612127/) | Asia Culture Center | Pexels License |
+| `study-desk-lamp.webp` | [Pexels 36831234](https://www.pexels.com/photo/vintage-desk-with-banker-s-lamp-in-study-36831234/) | Việt Anh Nguyễn | Pexels License |
+| `study-cafe-students.webp` | [Pexels 41810739](https://www.pexels.com/photo/students-studying-in-a-modern-cafe-environment-41810739/) | Sóc Năng Động | Pexels License |
+| `study-cafe-laptop.webp` | [Pexels 6393005](https://www.pexels.com/photo/student-sitting-at-table-with-cup-of-coffee-and-browsing-laptop-6393005/) | William Fortunato | Pexels License |
+| `study-night-lamp.webp` | [Pexels 30149857](https://www.pexels.com/photo/cozy-workspace-with-coffee-and-laptop-lamp-30149857/) | Han | Pexels License |
+| `bookcafe-nook-korea.webp` | [Pexels 29956386](https://www.pexels.com/photo/cozy-book-nook-with-succulents-in-korean-cafe-29956386/) | WON JONG LEE | Pexels License |
+| `bookcafe-shelves.webp` | [Pexels 18465315](https://www.pexels.com/photo/wooden-furniture-and-bookshelves-in-a-cozy-cafe-18465315/) | cincai photo | Pexels License |
+| `lpcafe-vinyl-display.webp` | [Pexels 41931259](https://www.pexels.com/photo/cozy-cafe-with-vinyl-record-display-and-coffee-setup-41931259/) | Rahime Gül | Pexels License |
+| `late-cafe-window-night.webp` | [Pexels 14773127](https://www.pexels.com/photo/windows-of-a-coffee-shop-14773127/) | Greg Betanov | Pexels License |
+| `comic-cafe-nolsoop.webp` | [File:20200225놀숲 원주혁신점.jpg](https://commons.wikimedia.org/wiki/File:20200225%EB%86%80%EC%88%B2_%EC%9B%90%EC%A3%BC%ED%98%81%EC%8B%A0%EC%A0%90.jpg) | choi kwangmo | CC0 |
+| `comic-cafe-booths.webp` | [File:20200229놀숲 원주단계점2.jpg](https://commons.wikimedia.org/wiki/File:20200229%EB%86%80%EC%88%B2_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B3%84%EC%A0%902.jpg) | choi kwangmo | CC0 |
+| `bookcafe-byeolmadang.webp` | [File:별마당도서관3.jpg](https://commons.wikimedia.org/wiki/File:%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%803.jpg) | LR0725 | CC BY-SA 4.0 |
+| `bookcafe-library-korea.webp` | [File:20250617 신길문화체육도서관 1층 카페 내부.jpg](https://commons.wikimedia.org/wiki/File:20250617_%EC%8B%A0%EA%B8%B8%EB%AC%B8%ED%99%94%EC%B2%B4%EC%9C%A1%EB%8F%84%EC%84%9C%EA%B4%80_1%EC%B8%B5_%EC%B9%B4%ED%8E%98_%EB%82%B4%EB%B6%80.jpg) | Striker9498 | CC0 |
+
+Note: the CC BY-SA file (`bookcafe-byeolmadang.webp`) is a resized adaptation shared under the same licence as the original. `comic-cafe-nolsoop.webp` and `comic-cafe-booths.webp` show Nolsoop branches in Wonju, `bookcafe-byeolmadang.webp` shows the Starfield Library at COEX, Seoul, and `bookcafe-library-korea.webp` shows the ground-floor café of the Singil Culture & Sports Library, Seoul. The remaining Pexels images illustrate room types rather than named Korean venues, except `study-acc-reading-room.webp` (Asia Culture Center, Gwangju) and `bookcafe-nook-korea.webp` (a Korean café). No watermarks, no close-up faces, and no close-up of a brand mark beyond the named businesses.

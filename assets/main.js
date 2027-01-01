@@ -122,6 +122,20 @@
       date: '2026-12-29T20:30:00+09:00',
       displayDate: '29 December 2026',
       readTime: '20 min read'
+    },
+    {
+      slug: 'korean-study-cafes-book-cafes-late-night-guide.html',
+      category: 'culture',
+      categoryLabel: 'Café Culture',
+      kicker: 'Study, books & late nights',
+      title: 'Korean Study Cafés, Book Cafés & Late-Night Work Spots: How Study Cafés (스터디카페), Reading Rooms, Comic Cafés & 24-Hour Spots Work',
+      shortTitle: 'Korean study cafés, book cafés & late-night work spots',
+      excerpt: 'How paid study cafés (스터디카페) and old reading rooms work, what hourly, day, time and four-week passes cost, the rules inside the room, café study (카공) and no-study zones, book cafés and public libraries, comic cafés (만화카페), and where to find a seat after midnight in Seoul.',
+      image: 'images/study-carrel-lamps.webp',
+      imageAlt: 'A row of individual study stations with wooden desks, black chairs, monitors and bankers’ lamps in a quiet study room',
+      date: '2027-01-01T20:30:00+09:00',
+      displayDate: '1 January 2027',
+      readTime: '21 min read'
     }
   ];
 
