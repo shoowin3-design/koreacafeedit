@@ -1517,3 +1517,11 @@ figcaption .credit { color: var(--muted-light); font-size: 10px; letter-spacing:
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Wide fact tables scroll inside their own wrapper on small screens (Article 10 onward) */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 26px 0 28px; }
+.table-scroll > .fact-table { margin: 0; }
+@media (max-width: 720px) {
+  .table-scroll > .fact-table { display: table; width: 100%; min-width: 700px; }
+  .table-scroll > .fact-table th, .table-scroll > .fact-table td { overflow-wrap: break-word; }
+}
