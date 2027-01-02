@@ -136,6 +136,20 @@
       date: '2027-01-01T20:30:00+09:00',
       displayDate: '1 January 2027',
       readTime: '21 min read'
+    },
+    {
+      slug: 'korean-street-pastries-market-snacks-guide.html',
+      category: 'desserts',
+      categoryLabel: 'Desserts & Bakery',
+      kicker: 'Winter stalls & market pastries',
+      title: 'Korean Street Pastries & Traditional Market Snacks: Bungeoppang, Hotteok, Hodu-gwaja, Kkwabaegi, Gyeran-ppang & How Winter Stalls Work',
+      shortTitle: 'Korean street pastries & traditional market snacks',
+      excerpt: 'What Korea’s winter street pastries are and how the stalls work — bungeoppang and its fillings, hotteok and Busan’s seed hotteok, Cheonan’s hodu-gwaja, market kkwabaegi and gyeran-ppang — plus 2025–26 prices, how bungeoppang differs from Japanese taiyaki, where to go and how to order.',
+      image: 'images/street-bungeoppang-rack.webp',
+      imageAlt: 'Pale golden bungeoppang, fish-shaped Korean pastries, cooling on a wire rack, one broken open to show the soft batter inside',
+      date: '2027-01-02T20:40:00+09:00',
+      displayDate: '2 January 2027',
+      readTime: '22 min read'
     }
   ];
 

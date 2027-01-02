@@ -155,3 +155,24 @@ Fourteen new photographs: ten from Pexels (Pexels License, resized only) and fou
 | `bookcafe-library-korea.webp` | [File:20250617 신길문화체육도서관 1층 카페 내부.jpg](https://commons.wikimedia.org/wiki/File:20250617_%EC%8B%A0%EA%B8%B8%EB%AC%B8%ED%99%94%EC%B2%B4%EC%9C%A1%EB%8F%84%EC%84%9C%EA%B4%80_1%EC%B8%B5_%EC%B9%B4%ED%8E%98_%EB%82%B4%EB%B6%80.jpg) | Striker9498 | CC0 |
 
 Note: the CC BY-SA file (`bookcafe-byeolmadang.webp`) is a resized adaptation shared under the same licence as the original. `comic-cafe-nolsoop.webp` and `comic-cafe-booths.webp` show Nolsoop branches in Wonju, `bookcafe-byeolmadang.webp` shows the Starfield Library at COEX, Seoul, and `bookcafe-library-korea.webp` shows the ground-floor café of the Singil Culture & Sports Library, Seoul. The remaining Pexels images illustrate room types rather than named Korean venues, except `study-acc-reading-room.webp` (Asia Culture Center, Gwangju) and `bookcafe-nook-korea.webp` (a Korean café). No watermarks, no close-up faces, and no close-up of a brand mark beyond the named businesses.
+
+## Article 10 — Korean street pastries & traditional market snacks (`street-*.webp`)
+
+Twelve new photographs, all from Wikimedia Commons (CC0, CC BY 4.0, CC BY 2.0, CC BY-SA 3.0 and CC BY-SA 2.0 licences; resized only except where noted). Full source pages and licence links are in [../ASSET_CREDITS.md](../ASSET_CREDITS.md), rows 118–129.
+
+| File | Source page | Author | Licence |
+| --- | --- | --- | --- |
+| `street-bungeoppang-rack.webp` | [File:시장 2.jpg](https://commons.wikimedia.org/wiki/File:%EC%8B%9C%EC%9E%A5_2.jpg) | Chae Ji-young | CC BY 4.0 |
+| `street-bungeoppang-stall.webp` | [File:Gyeranppang 서울特別市 Shop (25780257342).jpg](https://commons.wikimedia.org/wiki/File:Gyeranppang_%EC%84%9C%EC%9A%B8%E7%89%B9%E5%88%A5%E5%B8%82_Shop_(25780257342).jpg) | anokarina | CC BY-SA 2.0 |
+| `street-gyeranppang-griddle.webp` | [File:Gyeran-ppang bungeo-ppang.jpg](https://commons.wikimedia.org/wiki/File:Gyeran-ppang_bungeo-ppang.jpg) | anokarina | CC BY-SA 2.0 |
+| `street-hotteok-griddle.webp` | [File:Hotteok 2.jpg](https://commons.wikimedia.org/wiki/File:Hotteok_2.jpg) | Sandra Vallaure | CC BY 2.0 |
+| `street-hotteok-filling.webp` | [File:Hotteokfilling.jpg](https://commons.wikimedia.org/wiki/File:Hotteokfilling.jpg) | keizie / 정희 강 | CC BY 2.0 |
+| `street-hotteok-busan.webp` | [File:Busan 20241221 131804.jpg](https://commons.wikimedia.org/wiki/File:Busan_20241221_131804.jpg) | Ka23 13 | CC BY 4.0 |
+| `street-hotteok-sleeve.webp` | [File:Food (31205143483).jpg](https://commons.wikimedia.org/wiki/File:Food_(31205143483).jpg) | bryan... | CC BY-SA 2.0 |
+| `street-hodugwaja-shop.webp` | [File:2020-03-27 12.06.55 경기광주휴게소 광주방향 호두과자 상점.jpg](https://commons.wikimedia.org/wiki/File:2020-03-27_12.06.55_%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC%ED%9C%B4%EA%B2%8C%EC%86%8C_%EA%B4%91%EC%A3%BC%EB%B0%A9%ED%96%A5_%ED%98%B8%EB%91%90%EA%B3%BC%EC%9E%90_%EC%83%81%EC%A0%90.jpg) | Choi Kwang-mo | CC0 |
+| `street-hodugwaja-machine.webp` | [File:Hodu Cake Burning Frame.jpg](https://commons.wikimedia.org/wiki/File:Hodu_Cake_Burning_Frame.jpg) | Asfreeas | CC BY-SA 3.0 |
+| `street-hodugwaja-bag.webp` | [File:호두과자.jpg](https://commons.wikimedia.org/wiki/File:%ED%98%B8%EB%91%90%EA%B3%BC%EC%9E%90.jpg) | Asfreeas | CC BY-SA 3.0 |
+| `street-kkwabaegi-pile.webp` | [File:2020-04-06 12.44.50 횡성5일장 꽈배기.jpg](https://commons.wikimedia.org/wiki/File:2020-04-06_12.44.50_%ED%9A%A1%EC%84%B15%EC%9D%BC%EC%9E%A5_%EA%BD%88%EB%B0%B0%EA%B8%B0.jpg) | Choi Kwang-mo | CC0 |
+| `street-kkwabaegi-tray.webp` | [File:Kkwabaegi.jpg](https://commons.wikimedia.org/wiki/File:Kkwabaegi.jpg) | 쪼끄미** | CC BY 4.0 |
+
+Note: the CC BY-SA files are resized adaptations shared under the same licence as the originals; `street-gyeranppang-griddle.webp` was also cropped (the bottom 58% of the frame, to exclude the vendor’s face and leave the griddle). `street-bungeoppang-stall.webp` shows a night stall in Seoul whose sign reads 행복한 잉어빵; `street-hotteok-sleeve.webp` shows a hotteok bought near Bukchon Hanok Village, Seoul; `street-hodugwaja-shop.webp` shows the Gwangju Service Area on the Yeongdong Expressway; `street-kkwabaegi-pile.webp` shows the Hoengseong five-day market; `street-hotteok-busan.webp` was taken in Busan. The remaining images illustrate the pastry or the stall rather than a named venue. No watermarks, no close-up faces of identifiable people, and no close-up of a brand mark beyond the stall sign named here.
